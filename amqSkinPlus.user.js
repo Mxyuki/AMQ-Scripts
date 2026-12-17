@@ -5,8 +5,8 @@
 // @description  Rebuilds the avatar shop: character browser, recolor grid, filters, wishlist, bulk buy, gacha with drop rates and pull animation, emotes, backgrounds and decorations.
 // @author       Myuki
 // @match        https://*.animemusicquiz.com/*
-// @downloadURL  https://github.com/Mxyuki/AMQ-Scripts/raw/main/amqSkinPlus.user.js
-// @updateURL    https://github.com/Mxyuki/AMQ-Scripts/raw/main/amqSkinPlus.user.js
+// @downloadURL  https://github.com/Mxyuki/AMQ-Scripts/raw/refs/heads/main/amqSkinPlus.user.js
+// @updateURL    https://github.com/Mxyuki/AMQ-Scripts/raw/refs/heads/main/amqSkinPlus.user.js
 // ==/UserScript==
 
 "use strict";
